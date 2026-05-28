@@ -1,84 +1,84 @@
-# **Prueba A/B: Sistema de Recomendación Mejorado**
+# **A/B Test: Improved Recommendation System**
 
-Este proyecto se centra en el análisis estadístico riguroso de una prueba A/B realizada en una tienda de comercio electrónico internacional durante diciembre 2020 - enero 2021. El objetivo principal es evaluar si un sistema de recomendaciones personalizado mejorado incrementa la tasa de conversión en el embudo de compra (product_page → product_card → purchase) para usuarios nuevos de la Unión Europea, determinando si la mejora es estadísticamente significativa y prácticamente relevante para justificar su implementación global.
+This project focuses on the rigorous statistical analysis of an A/B test conducted in an international e-commerce store during December 2020 - January 2021. The main objective is to evaluate whether an improved personalized recommendation system increases the conversion rate in the purchase funnel (product_page → product_card → purchase) for new users from the European Union, determining if the improvement is statistically significant and practically relevant to justify its global implementation.
 
-**Objetivo**
+**Objective**
 
-El proyecto se estructura en las siguientes fases principales:
+The project is structured into the following main phases:
 
-1. **Introducción al Proyecto:** Contexto, motivación y diseño experimental.
-2. **Inicialización y Carga de Datos:** Importación de librerías y carga de datasets.
-3. **Preprocesamiento y Limpieza de Datos:** Preparación y validación de datos.
-4. **Análisis Exploratorio de Datos (EDA):** Exploración de distribuciones y validación de balance.
-5. **Construcción del Embudo de Conversión:** Definición y cálculo de tasas por etapa.
-6. **Evaluación Estadística A/B:** Pruebas Z de proporciones y análisis de significancia.
-7. **Conclusiones Finales del Proyecto:** Síntesis de hallazgos.
-8. **Conclusión General del Análisis:** Reflexión y recomendaciones.
+1. **Project Introduction:** Context, motivation, and experimental design.
+2. **Initialization and Data Loading:** Import of libraries and loading of datasets.
+3. **Data Preprocessing and Cleaning:** Preparation and validation of data.
+4. **Exploratory Data Analysis (EDA):** Exploration of distributions and balance validation.
+5. **Construction of the Conversion Funnel:** Definition and calculation of rates by stage.
+6. **Statistical A/B Evaluation:** Z-tests of proportions and significance analysis.
+7. **Final Project Conclusions:** Synthesis of findings.
+8. **General Analysis Conclusion:** Reflection and recommendations.
 
-**🛠️ Tecnologías Utilizadas**
+**🛠️ Technologies Used**
 
-* **Python:** Lenguaje principal para el análisis de datos.
-* **Pandas:** Para la manipulación, limpieza y agregación de datos.
-* **NumPy:** Para operaciones numéricas y manejo de arrays.
-* **Matplotlib y Seaborn:** Para la visualización de datos, incluyendo gráficos de embudo, distribuciones temporales y comparativas A/B.
-* **SciPy:** Para la realización de pruebas estadísticas (prueba Z de proporciones).
-* **Jupyter Notebook:** Entorno interactivo para el desarrollo del análisis.
+* **Python:** Main language for data analysis.
+* **Pandas:** For data manipulation, cleaning, and aggregation.
+* **NumPy:** For numerical operations and array handling.
+* **Matplotlib and Seaborn:** For data visualization, including funnel charts, temporal distributions, and A/B comparisons.
+* **SciPy:** For performing statistical tests (Z-test of proportions).
+* **Jupyter Notebook:** Interactive environment for analysis development.
 
-**Pasos Clave**
+**Key Steps**
 
-1. **Introducción al Proyecto:**
-   - Se describe el contexto de negocio, la importancia de los sistemas de recomendación y el diseño experimental.
-   - Se formulan hipótesis nulas y alternativas, con métricas clave del embudo.
+1. **Project Introduction:**
+   - The business context, the importance of recommendation systems, and the experimental design are described.
+   - Null and alternative hypotheses are formulated, along with key funnel metrics.
 
-2. **Inicialización y Carga de Datos:**
-   - Se importan librerías necesarias y se cargan datasets de eventos, usuarios y asignación A/B.
-   - Se realiza exploración inicial de la estructura de datos.
+2. **Initialization and Data Loading:**
+   - Necessary libraries are imported and datasets for events, users, and A/B assignment are loaded.
+   - Initial exploration of the data structure is performed.
 
-3. **Preprocesamiento y Limpieza de Datos:**
-   - Se convierten fechas, se tratan valores nulos y duplicados.
-   - Se filtra a usuarios elegibles (UE, registrados el 2020-12-07) y se valida la asignación A/B.
+3. **Data Preprocessing and Cleaning:**
+   - Dates are converted; null values and duplicates are handled.
+   - Eligible users (EU, registered on 2020-12-07) are filtered and A/B assignment is validated.
 
-4. **Análisis Exploratorio de Datos (EDA):**
-   - Se analiza la distribución de usuarios y eventos por grupo.
-   - Se valida el balance A/B y se detectan anomalías temporales.
+4. **Exploratory Data Analysis (EDA):**
+   - Distribution of users and events per group is analyzed.
+   - A/B balance is validated and temporal anomalies are detected.
 
-5. **Construcción del Embudo de Conversión:**
-   - Se definen las etapas: product_page, product_card, purchase.
-   - Se calculan tasas de conversión por etapa y se comparan grupos A y B.
+5. **Construction of the Conversion Funnel:**
+   - Stages are defined: product_page, product_card, purchase.
+   - Conversion rates per stage are calculated and Group A and Group B are compared.
 
-6. **Evaluación Estadística A/B:**
-   - Se aplican pruebas Z de proporciones para cada etapa y la conversión completa.
-   - Se evalúa significancia estadística (p-value < 0.05) y umbral práctico (≥10% mejora).
+6. **Statistical A/B Evaluation:**
+   - Z-tests of proportions are applied for each stage and for full conversion.
+   - Statistical significance (p-value < 0.05) and practical threshold (≥10% improvement) are evaluated.
 
-7. **Conclusiones Finales del Proyecto:**
-   - Se sintetizan hallazgos clave del EDA, embudo y estadísticas.
+7. **Final Project Conclusions:**
+   - Key findings from the EDA, funnel, and statistics are synthesized.
 
-8. **Conclusión General del Análisis:**
-   - Se reflexiona sobre la fiabilidad del experimento y se formulan recomendaciones de implementación.
+8. **General Analysis Conclusion:**
+   - The reliability of the experiment is reflected upon, and implementation recommendations are formulated.
 
-**Resultados**
+**Results**
 
-El análisis revela que:
+The analysis reveals that:
 
-- **Validación del Experimento:** Dataset limpio con usuarios únicos, grupos balanceados (~50% A, ~50% B), período de observación controlado (25 días).
-- **Embudo de Conversión:** Tasas varían por etapa; el Grupo B muestra mejoras en algunas etapas, pero se evalúa contra el umbral del 10%.
-- **Evaluación Estadística:** Se aplican pruebas Z con α=0.05; la decisión de implementación depende de si se cumple significancia estadística y mejora ≥10% en la conversión completa.
-- **Decisión Final:** Condicional a los datos específicos; si ambos criterios se cumplen, se recomienda implementar el sistema de recomendaciones. Caso contrario, no implementar o iterar. El experimento es confiable bajo los parámetros estudiados (usuarios nuevos UE, período estacional), pero con limitaciones como audiencia homogénea y ventana temporal corta.
+- **Experiment Validation:** Clean dataset with unique users, balanced groups (~50% A, ~50% B), controlled observation period (25 days).
+- **Conversion Funnel:** Rates vary by stage; Group B shows improvements in some stages, but it is evaluated against the 10% threshold.
+- **Statistical Evaluation:** Z-tests are applied with α=0.05; the implementation decision depends on whether statistical significance and ≥10% improvement in full conversion are met.
+- **Final Decision:** Conditional on specific data; if both criteria are met, it is recommended to implement the recommendation system. Otherwise, do not implement or iterate. The experiment is reliable under the studied parameters (new EU users, seasonal period), but with limitations such as homogeneous audience and short time window.
 
-**Cómo Ejecutar el Proyecto**
+**How to Run the Project**
 
-1. Clona este repositorio en tu máquina local.
+1. Clone this repository to your local machine.
    ```bash
     git clone (https://github.com/ferchi4/Proyecto_spring_12)   ```
 
-2. Asegúrate de tener instaladas las dependencias necesarias:
+2. Ensure you have the necessary dependencies installed:
    ```bash
    pip install pandas numpy matplotlib seaborn scipy jupyter
    ```
 
-3. Coloca los archivos de datos (events.csv, users.csv, ab_test_assignment.csv) en el mismo directorio que el notebook.
+3. Place the data files (events.csv, users.csv, ab_test_assignment.csv) in the same directory as the notebook.
 
-4. Abre y ejecuta el archivo `Test AB.ipynb` en Jupyter Notebook.
+4. Open and run the file `Test AB.ipynb` in Jupyter Notebook.
    ```bash
    jupyter notebook Test AB.ipynb
    ```
